@@ -1,6 +1,6 @@
 name: pointer_interceptor_android
 description: Android implementation of the pointer_interceptor plugin.
-version: 0.0.1
+version: 0.1.0
 
 environment:
   sdk: ^3.3.0
