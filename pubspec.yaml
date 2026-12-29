@@ -1,6 +1,6 @@
 name: pointer_interceptor_android
 description: Android implementation of the pointer_interceptor plugin.
-version: 0.0.1
+version: 0.1.0
 
 environment:
   sdk: ^3.3.0
@@ -23,8 +23,11 @@ dependencies:
   webview_flutter: ^4.0.0
 
 dev_dependencies:
+  # Wide range so the package can still be developed on its minimum Flutter SDK.
+  flutter_lints: ">=4.0.0 <7.0.0"
   flutter_test:
     sdk: flutter
+  webview_flutter_platform_interface: ^2.0.0
 
 topics:
   - pointer-interceptor

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:pointer_interceptor_android/pointer_interceptor_android.dart';
 import 'package:webview_flutter/webview_flutter.dart';
@@ -19,19 +19,19 @@ class TestAppState extends State<TestApp> {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
-        home: Scaffold(
-      body: const Text('Body'),
-      floatingActionButton: FloatingActionButton(
-          onPressed: () {},
-          child: PointerInterceptorAndroid().buildWidget(
-              child: TextButton(
-            onPressed: () => setState(() {
+    return Directionality(
+      textDirection: TextDirection.ltr,
+      child: Center(
+        child: PointerInterceptorAndroid().buildWidget(
+          child: GestureDetector(
+            onTap: () => setState(() {
               _buttonText = 'Clicked';
             }),
             child: Text(_buttonText),
-          ))),
-    ));
+          ),
+        ),
+      ),
+    );
   }
 }
 
